@@ -1,6 +1,6 @@
 # Diabetes Risk Prediction with Explainable Machine Learning
 
-## Created by:
+## Created by
 - Konstantinos Xenoktistakis
 - Dimosthenis Gkitzenas
 - Panos Zachos
