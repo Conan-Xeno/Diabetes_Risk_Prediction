@@ -1,5 +1,10 @@
 # Diabetes Risk Prediction with Explainable Machine Learning
 
+## Created by:
+- Konstantinos Xenoktistakis
+- Dimosthenis Gkitzenas
+- Panos Zachos
+
 ## Project overview
 This project predicts diabetes risk from health indicator data and compares an interpretable baseline against a stronger tree-based model. The workflow emphasizes:
 - clean preprocessing
